@@ -1,0 +1,20 @@
+WIDTH = 600
+HEIGHT = 600
+
+ROWS = 3
+COLS = 3
+
+SQUARE_SIZE = WIDTH // COLS
+
+LINE_WIDTH = 10
+CIRC_WIDTH = 15
+RADIUS = SQUARE_SIZE // 4
+CROSS_WIDTH = 20
+
+OFFSET = 50
+
+# colors
+BG_COLOR = (255, 255, 255)  # white
+LINE_COLOR = (0, 0, 0)      # black
+CIRC_COLOR = (255, 0, 0)    # red
+CROSS_COLOR = (0, 0, 255)   # blue
